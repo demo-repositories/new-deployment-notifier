@@ -1,5 +1,5 @@
 {
-  "name": "basic-studio",
+  "name": "new-version-notifier",
   "private": true,
   "version": "1.0.0",
   "main": "package.json",
@@ -9,12 +9,17 @@
     "start": "sanity start",
     "build": "sanity build",
     "deploy": "sanity deploy",
-    "deploy-graphql": "sanity graphql deploy"
+    "deploy-graphql": "sanity graphql deploy",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint --ignore-path .gitignore --max-warnings 0 .",
+    "format": "prettier --ignore-path .gitignore --write ."
   },
   "keywords": [
     "sanity"
   ],
   "dependencies": {
+    "@sanity/icons": "^3.7.4",
+    "@sanity/ui": "^3.1.11",
     "@sanity/vision": "^4.16.0",
     "react": "^19.1",
     "react-dom": "^19.1",
@@ -25,7 +30,10 @@
     "@sanity/eslint-config-studio": "^5.0.2",
     "@types/react": "^19.1",
     "eslint": "^9.28",
-    "prettier": "^3.5",
+    "eslint-plugin-import": "*",
+    "eslint-plugin-prettier": "*",
+    "eslint-plugin-simple-import-sort": "*",
+    "prettier": "*",
     "typescript": "^5.8"
   },
   "prettier": {
